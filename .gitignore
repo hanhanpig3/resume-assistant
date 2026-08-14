@@ -1,0 +1,17 @@
+# ---- 依赖与构建缓存 ----
+node_modules/
+
+# ---- 个人工作区 / 不应公开的本地文件 ----
+.workbuddy/
+
+# ---- 隐私：个人简历数据备份（本地「导出/JSON 备份」产生），严禁提交 ----
+/ResuMate-简历数据-备份.json
+/ResuMate-*.json
+*.resumate.json
+
+# ---- 密钥类：任何形式的 Key/token 文件一律不进库 ----
+.env
+.env.*
+*.secret
+*.key
+# 注意：程序内的 API Key 始终只存于浏览器 localStorage，不落磁盘；切勿把 Key 写进任何源码/文档后提交。
